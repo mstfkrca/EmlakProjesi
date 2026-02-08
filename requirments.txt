@@ -1,0 +1,4 @@
+seleniumbase
+beautifulsoup4
+streamlit
+pandas

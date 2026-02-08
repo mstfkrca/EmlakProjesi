@@ -1,0 +1,17 @@
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Veritabanı (Kendi yerel verin gitmesin)
+*.db
+
+# Ekran görüntüleri (Çok yer kaplar)
+screenshots/
+
+# Sanal ortam (Varsa)
+venv/
+env/
+.env
+
+# VS Code ayarları
+.vscode/
